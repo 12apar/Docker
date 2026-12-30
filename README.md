@@ -13,12 +13,12 @@ A hands-on learning project covering Docker fundamentals, essential commands, im
 
 ## Practical Modules
 
-| Module | Topics | Status |
-|---|---|---|
-| 01 | Essential Docker Commands | In Progress |
-| 02 | Images and Containers | Planned |
-| 03 | Container Management | Planned |
-| 04 | Logs and Inspection | Planned |
+| Module | Topics                    | Status    |
+| ------ | ------------------------- | --------- |
+| 01     | Essential Docker Commands | Completed |
+| 02     | Images and Containers     | Planned   |
+| 03     | Container Management      | Planned   |
+| 04     | Logs and Inspection       | Planned   |
 
 ## Environment
 
@@ -36,10 +36,3 @@ docker-fundamentals/
 │   └── README.md
 └── screenshots/
 ```
-
-## Learning Approach
-
-Every module includes explanations, commands, practical exercises, observations, and troubleshooting notes.
-
-All practical work is performed locally using Docker Desktop.
-
